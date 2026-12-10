@@ -1,0 +1,199 @@
+{
+  "benchmark": {
+    "ticker": "^NSEI",
+    "name": "Nifty 50",
+    "price": 24380.50,
+    "week4_return_pct": 1.45,
+    "timestamp": "2026-12-10T15:30:00+05:30"
+  },
+  "tickers": {
+    "RELIANCE.NS": {
+      "ticker": "RELIANCE.NS",
+      "company_name": "Reliance Industries Limited",
+      "sector": "Energy & Conglomerate",
+      "currency": "INR",
+      "price": 1318.40,
+      "prev_close": 1309.20,
+      "change_pct": 0.70,
+      "week4_return_pct": 2.85,
+      "nifty_week4_return_pct": 1.45,
+      "pe_ratio": 25.4,
+      "market_cap_cr": 1784200,
+      "volatility_annual_pct": 21.8,
+      "week52_high": 1608.80,
+      "week52_low": 1217.00,
+      "last_updated": "2026-12-10T15:30:00+05:30",
+      "sources": [
+        {
+          "source_id": "SRC-YF-RELIANCE",
+          "source_name": "Yahoo Finance / NSE Market Snapshot (Cached Fallback)",
+          "timestamp": "2026-12-10T15:30:00+05:30",
+          "trust_tier": "PRIMARY_MARKET",
+          "excerpt": "RELIANCE.NS last price ₹1,318.40 (+0.70% daily), 4-week return +2.85% vs Nifty 50 +1.45%, P/E 25.4x, annualized volatility 21.8%."
+        },
+        {
+          "source_id": "SRC-NSE-RELIANCE-FILING",
+          "source_name": "NSE Shareholding & Promoter Pledge Register",
+          "timestamp": "2026-12-08T18:15:00+05:30",
+          "trust_tier": "PRIMARY_FILING",
+          "excerpt": "Promoter & promoter group holding stands steady at 50.24% with 0.00% shares pledged or encumbered as of the latest quarterly NSE filing."
+        },
+        {
+          "source_id": "SRC-NSE-RELIANCE-DEALS",
+          "source_name": "NSE Bulk & Block Deal Surveillance Feed",
+          "timestamp": "2026-12-10T15:35:00+05:30",
+          "trust_tier": "PRIMARY_FILING",
+          "excerpt": "No abnormal promoter bulk/block sell orders recorded in the last 10 trading sessions; institutional delivery volume remains near 54% of total turnover."
+        },
+        {
+          "source_id": "SRC-MACRO-INDIA",
+          "source_name": "RBI & Domestic Macro Liquidity Bulletin",
+          "timestamp": "2026-12-06T10:00:00+05:30",
+          "trust_tier": "PRIMARY_MACRO",
+          "excerpt": "Domestic telecom ARPU expansion and steady retail footfalls offset softer O2C refining cracks; RBI policy stance remains neutral with stable liquidity."
+        }
+      ]
+    },
+    "TCS.NS": {
+      "ticker": "TCS.NS",
+      "company_name": "Tata Consultancy Services Limited",
+      "sector": "Information Technology",
+      "currency": "INR",
+      "price": 4142.75,
+      "prev_close": 4160.10,
+      "change_pct": -0.42,
+      "week4_return_pct": 1.90,
+      "nifty_week4_return_pct": 1.45,
+      "pe_ratio": 30.8,
+      "market_cap_cr": 1498500,
+      "volatility_annual_pct": 18.4,
+      "week52_high": 4592.25,
+      "week52_low": 3591.50,
+      "last_updated": "2026-12-10T15:30:00+05:30",
+      "sources": [
+        {
+          "source_id": "SRC-YF-TCS",
+          "source_name": "Yahoo Finance / NSE Market Snapshot (Cached Fallback)",
+          "timestamp": "2026-12-10T15:30:00+05:30",
+          "trust_tier": "PRIMARY_MARKET",
+          "excerpt": "TCS.NS last price ₹4,142.75 (-0.42% daily), 4-week return +1.90% vs Nifty 50 +1.45%, P/E 30.8x, annualized volatility 18.4%."
+        },
+        {
+          "source_id": "SRC-NSE-TCS-FILING",
+          "source_name": "NSE Shareholding & Corporate Filings",
+          "timestamp": "2026-12-05T17:45:00+05:30",
+          "trust_tier": "PRIMARY_FILING",
+          "excerpt": "Tata Sons promoter holding at 71.77% with 0.00% pledged shares; Q2 total contract value (TCV) order book reported at $8.6 billion."
+        },
+        {
+          "source_id": "SRC-NSE-TCS-DEALS",
+          "source_name": "NSE Bulk & Block Deal Surveillance Feed",
+          "timestamp": "2026-12-10T15:35:00+05:30",
+          "trust_tier": "PRIMARY_FILING",
+          "excerpt": "Zero unscheduled promoter block sales; FII ownership steady at 12.6% with routine index rebalancing flows."
+        },
+        {
+          "source_id": "SRC-MACRO-IT",
+          "source_name": "US BFSI & USD/INR Export Conditions Summary",
+          "timestamp": "2026-12-09T09:30:00+05:30",
+          "trust_tier": "PRIMARY_MACRO",
+          "excerpt": "USD/INR near 84.6 supports IT export realization, though US discretionary tech spend recovery remains gradual."
+        }
+      ]
+    },
+    "HDFCBANK.NS": {
+      "ticker": "HDFCBANK.NS",
+      "company_name": "HDFC Bank Limited",
+      "sector": "Financial Services",
+      "currency": "INR",
+      "price": 1764.30,
+      "prev_close": 1751.80,
+      "change_pct": 0.71,
+      "week4_return_pct": 3.40,
+      "nifty_week4_return_pct": 1.45,
+      "pe_ratio": 19.6,
+      "market_cap_cr": 1345000,
+      "volatility_annual_pct": 19.2,
+      "week52_high": 1880.00,
+      "week52_low": 1363.55,
+      "last_updated": "2026-12-10T15:30:00+05:30",
+      "sources": [
+        {
+          "source_id": "SRC-YF-HDFCBANK",
+          "source_name": "Yahoo Finance / NSE Market Snapshot (Cached Fallback)",
+          "timestamp": "2026-12-10T15:30:00+05:30",
+          "trust_tier": "PRIMARY_MARKET",
+          "excerpt": "HDFCBANK.NS last price ₹1,764.30 (+0.71% daily), 4-week return +3.40% vs Nifty 50 +1.45%, P/E 19.6x, annualized volatility 19.2%."
+        },
+        {
+          "source_id": "SRC-NSE-HDFCBANK-FILING",
+          "source_name": "NSE Regulatory & Quarterly Business Update",
+          "timestamp": "2026-12-04T19:00:00+05:30",
+          "trust_tier": "PRIMARY_FILING",
+          "excerpt": "Deposit growth outpaced loan growth in recent quarterly update, lowering the credit-deposit (CD) ratio steadily toward management comfort levels; GNPA remains near 1.36%."
+        },
+        {
+          "source_id": "SRC-NSE-HDFCBANK-DEALS",
+          "source_name": "NSE Bulk & Block Deal Surveillance Feed",
+          "timestamp": "2026-12-10T15:35:00+05:30",
+          "trust_tier": "PRIMARY_FILING",
+          "excerpt": "MSCI weight adjustment inflows largely absorbed; no unusual insider selling reported under SEBI PIT disclosures."
+        },
+        {
+          "source_id": "SRC-MACRO-BANKING",
+          "source_name": "RBI Banking Liquidity & Rate Sensitivity Monitor",
+          "timestamp": "2026-12-07T11:00:00+05:30",
+          "trust_tier": "PRIMARY_MACRO",
+          "excerpt": "Banking sector net interest margins (NIMs) remain sensitive to deposit repricing and RBI repo rate trajectory."
+        }
+      ]
+    },
+    "INFY.NS": {
+      "ticker": "INFY.NS",
+      "company_name": "Infosys Limited",
+      "sector": "Information Technology",
+      "currency": "INR",
+      "price": 1912.60,
+      "prev_close": 1903.45,
+      "change_pct": 0.48,
+      "week4_return_pct": 2.15,
+      "nifty_week4_return_pct": 1.45,
+      "pe_ratio": 28.9,
+      "market_cap_cr": 794200,
+      "volatility_annual_pct": 20.5,
+      "week52_high": 1991.45,
+      "week52_low": 1358.35,
+      "last_updated": "2026-12-10T15:30:00+05:30",
+      "sources": [
+        {
+          "source_id": "SRC-YF-INFY",
+          "source_name": "Yahoo Finance / NSE Market Snapshot (Cached Fallback)",
+          "timestamp": "2026-12-10T15:30:00+05:30",
+          "trust_tier": "PRIMARY_MARKET",
+          "excerpt": "INFY.NS last price ₹1,912.60 (+0.48% daily), 4-week return +2.15% vs Nifty 50 +1.45%, P/E 28.9x, annualized volatility 20.5%."
+        },
+        {
+          "source_id": "SRC-NSE-INFY-FILING",
+          "source_name": "NSE Corporate Guidance & Filings",
+          "timestamp": "2026-12-03T16:40:00+05:30",
+          "trust_tier": "PRIMARY_FILING",
+          "excerpt": "FY25 constant-currency revenue growth guidance raised to 3.75%-4.50%; operating margin band maintained at 20%-22%."
+        },
+        {
+          "source_id": "SRC-NSE-INFY-DEALS",
+          "source_name": "NSE Bulk & Block Deal Surveillance Feed",
+          "timestamp": "2026-12-10T15:35:00+05:30",
+          "trust_tier": "PRIMARY_FILING",
+          "excerpt": "Promoter group holding stable at 14.43% with zero pledged shares; routine institutional block crossings within 1% of VWAP."
+        },
+        {
+          "source_id": "SRC-MACRO-INFY",
+          "source_name": "Global Enterprise AI & IT Services Demand Note",
+          "timestamp": "2026-12-08T14:20:00+05:30",
+          "trust_tier": "PRIMARY_MACRO",
+          "excerpt": "Large deal pipeline in BFSI and manufacturing shows early stabilization alongside generative AI pilot conversions."
+        }
+      ]
+    }
+  }
+}
